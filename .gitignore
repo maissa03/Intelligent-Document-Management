@@ -1,0 +1,45 @@
+# Local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.npmrc
+credentials*.json
+# Python and JavaScript
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+node_modules/
+.next/
+out/
+dist/
+build/
+coverage/
+# Private inputs and generated data
+*.sqlite*
+*.db
+*.sql
+*.dump
+media/
+uploads/
+staticfiles/
+*.pdf
+*.doc*
+*.xlsx
+*.csv
+*.zip
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.log
+.cache/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

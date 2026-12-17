@@ -1,0 +1,8 @@
+# Experimental RL and legacy SOAP integrations
+gym==0.26.2
+numpy<2
+stable-baselines3>=2.3,<3
+shimmy>=2,<3
+spyne==2.14.0
+zeep>=4,<5
+lxml>=5
